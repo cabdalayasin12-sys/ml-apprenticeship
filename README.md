@@ -15,7 +15,8 @@ so that other beginners can follow it.
 | 4 | LLMs, RAG and agents | NZ Tenancy Law Assistant | Not started |
 | 5 | MLOps and cloud | Forecaster running on AWS | Not started |
 
-See [PLAN.md](PLAN.md) for my dates and weekly tasks.
+See my [study workflow for Levels 1 to 3](STUDY_WORKFLOW.md) for the daily routine
+and weekly topics, and [PLAN.md](PLAN.md) for the dates of all five levels.
 
 ## Lessons so far
 
