@@ -23,6 +23,7 @@ and weekly topics, and [PLAN.md](PLAN.md) for the dates of all five levels.
 | # | Lesson | What you learn |
 |---|---|---|
 | 1.1 | [Variables and Operators](01-Python-SQL-Data/01-Variables-and-Operators/) | Store values, calculate and print a result |
+| 1.2 | [Functions and Strings](01-Python-SQL-Data/02-Functions-and-Strings/) (in progress) | Write functions and clean text input |
 
 ## How this repository is organised
 
