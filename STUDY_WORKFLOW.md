@@ -8,28 +8,11 @@ finished, not when the date arrives.
 
 ## Timeline
 
-```mermaid
-gantt
-    title Levels 1 to 3
-    dateFormat YYYY-MM-DD
-    axisFormat %d %b
-    section Level 1
-    Python, pandas and SQL        :l1a, 2026-12-28, 2027-01-25
-    SQL and NZ Rent Tracker       :l1b, 2027-01-25, 2027-02-08
-    section Level 2
-    Machine learning              :l2a, 2027-02-08, 2027-03-15
-    Electricity Demand Forecaster :l2b, 2027-03-15, 2027-04-05
-    section Level 3
-    Deep learning and PyTorch     :l3a, 2027-04-05, 2027-04-26
-    NZ Bird Classifier            :l3b, 2027-04-26, 2027-05-17
-```
+![Timeline for Levels 1 to 3, December 2026 to May 2027](assets/timeline.svg)
 
 ## Daily workflow
 
-```mermaid
-flowchart LR
-    A["Learn<br/>1 h 15 min"] --> B["Practise<br/>45 min"] --> C["Break"] --> D["Build<br/>1 h 45 min"] --> E["Notes and commit<br/>15 min"]
-```
+![Daily workflow: learn, practise, break, build, notes](assets/daily-workflow.svg)
 
 | Time | What I do |
 |---|---|

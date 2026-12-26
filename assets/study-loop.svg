@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 874 194" width="874" height="194" role="img" aria-label="Learn, practise, build, review, publish. If I cannot explain every line, I practise again." font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#59636e"/></marker></defs>
+<rect x="1" y="1" width="872" height="192" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<rect x="24" y="40" width="146" height="68" rx="8" fill="#0969da"/>
+<text x="97.0" y="70.0" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">Learn</text>
+<text x="97.0" y="92.0" font-size="14" fill="#fff" font-weight="400" text-anchor="middle">one topic</text>
+<path d="M170 74H192" fill="none" stroke="#59636e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="194" y="40" width="146" height="68" rx="8" fill="#0969da"/>
+<text x="267.0" y="70.0" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">Practise</text>
+<text x="267.0" y="92.0" font-size="14" fill="#fff" font-weight="400" text-anchor="middle">small exercises</text>
+<path d="M340 74H362" fill="none" stroke="#59636e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="364" y="40" width="146" height="68" rx="8" fill="#0969da"/>
+<text x="437.0" y="70.0" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">Build</text>
+<text x="437.0" y="92.0" font-size="14" fill="#fff" font-weight="400" text-anchor="middle">something original</text>
+<path d="M510 74H532" fill="none" stroke="#59636e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="534" y="40" width="146" height="68" rx="8" fill="#0969da"/>
+<text x="607.0" y="70.0" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">Review</text>
+<text x="607.0" y="92.0" font-size="14" fill="#fff" font-weight="400" text-anchor="middle">explain every line</text>
+<path d="M680 74H702" fill="none" stroke="#59636e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="704" y="40" width="146" height="68" rx="8" fill="#1a7f37"/>
+<text x="777.0" y="70.0" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">Publish</text>
+<text x="777.0" y="92.0" font-size="14" fill="#fff" font-weight="400" text-anchor="middle">code and README</text>
+<path d="M607 108V150H267V110" fill="none" stroke="#59636e" stroke-width="2" marker-end="url(#a)"/>
+<text x="437" y="172" font-size="14" fill="#59636e" font-weight="400" text-anchor="middle">Cannot explain it yet? Practise again.</text>
+
+</svg>

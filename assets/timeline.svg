@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 874 304" width="874" height="304" role="img" aria-label="Level 1 from 28 December 2026 to 7 February 2027, Level 2 to 4 April, Level 3 to 16 May" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#59636e"/></marker></defs>
+<rect x="1" y="1" width="872" height="302" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<path d="M306 44V262" stroke="#d1d9e0"/>
+<text x="306" y="34" font-size="14" fill="#59636e" font-weight="400" text-anchor="middle">Jan</text>
+<path d="M430 44V262" stroke="#d1d9e0"/>
+<text x="430" y="34" font-size="14" fill="#59636e" font-weight="400" text-anchor="middle">Feb</text>
+<path d="M542 44V262" stroke="#d1d9e0"/>
+<text x="542" y="34" font-size="14" fill="#59636e" font-weight="400" text-anchor="middle">Mar</text>
+<path d="M666 44V262" stroke="#d1d9e0"/>
+<text x="666" y="34" font-size="14" fill="#59636e" font-weight="400" text-anchor="middle">Apr</text>
+<path d="M786 44V262" stroke="#d1d9e0"/>
+<text x="786" y="34" font-size="14" fill="#59636e" font-weight="400" text-anchor="middle">May</text>
+<text x="24" y="88" font-size="15" fill="#1f2328" font-weight="600" text-anchor="start">Level 1</text>
+<text x="92" y="70" font-size="14" fill="#1f2328" font-weight="400" text-anchor="start">Python, pandas and SQL</text>
+<rect x="290" y="52" width="112" height="26" rx="6" fill="#0969da"/>
+<text x="92" y="105" font-size="14" fill="#1f2328" font-weight="400" text-anchor="start">Project: NZ Rent Tracker</text>
+<rect x="402" y="87" width="56" height="26" rx="6" fill="#1a7f37"/>
+<text x="24" y="158" font-size="15" fill="#1f2328" font-weight="600" text-anchor="start">Level 2</text>
+<text x="92" y="140" font-size="14" fill="#1f2328" font-weight="400" text-anchor="start">Machine learning</text>
+<rect x="458" y="122" width="140" height="26" rx="6" fill="#0969da"/>
+<text x="92" y="175" font-size="14" fill="#1f2328" font-weight="400" text-anchor="start">Project: Demand Forecaster</text>
+<rect x="598" y="157" width="84" height="26" rx="6" fill="#1a7f37"/>
+<text x="24" y="228" font-size="15" fill="#1f2328" font-weight="600" text-anchor="start">Level 3</text>
+<text x="92" y="210" font-size="14" fill="#1f2328" font-weight="400" text-anchor="start">Deep learning and PyTorch</text>
+<rect x="682" y="192" width="84" height="26" rx="6" fill="#0969da"/>
+<text x="92" y="245" font-size="14" fill="#1f2328" font-weight="400" text-anchor="start">Project: NZ Bird Classifier</text>
+<rect x="766" y="227" width="84" height="26" rx="6" fill="#1a7f37"/>
+<rect x="290" y="274" width="14" height="14" rx="3" fill="#0969da"/><text x="310" y="286" font-size="14" fill="#59636e" font-weight="400" text-anchor="start">Study</text>
+<rect x="370" y="274" width="14" height="14" rx="3" fill="#1a7f37"/><text x="390" y="286" font-size="14" fill="#59636e" font-weight="400" text-anchor="start">Main project</text>
+
+</svg>

@@ -55,13 +55,7 @@ repository.
 
 ## How I study
 
-```mermaid
-flowchart LR
-    A[Learn] --> B[Practise] --> C[Build] --> D[Review]
-    D --> E{Can I explain<br/>every line?}
-    E -->|No| B
-    E -->|Yes| F[Publish]
-```
+![Study loop: learn, practise, build, review, publish](assets/study-loop.svg)
 
 4 hours a day, 6 days a week. The [study workflow](STUDY_WORKFLOW.md) has the
 full details.
